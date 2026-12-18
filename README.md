@@ -340,7 +340,7 @@ Ready-to-run examples live in [`examples/`](examples); each reads your key from 
 ## Why PriceBell?
 
 - **A watchlist that runs on its own** — each product is checked on schedule, from every 5 minutes to every 24 hours depending on the plan.
-- **33 Google Shopping countries** — from the US, the UK and the euro area to Canada, Brazil, India, Australia and the UAE, each priced in its own currency.
+- **34 Google Shopping countries** — from the US, the UK and the euro area to Canada, Brazil, India, Australia and the UAE, each priced in its own currency.
 - **Every seller at once** — the offers of a product as sold new, cheapest first, with struck-through prices and the median price.
 - **Compare countries** — track the same product in several countries and see where it's cheapest, converted at the day's reference rates.
 - **Price history for any product ID** — read every price PriceBell has seen, free and without tracking the product.
@@ -367,7 +367,7 @@ Ready-to-run examples live in [`examples/`](examples); each reads your key from 
 
 ### Which countries are supported?
 
-33: `us`, `gb`, `fr`, `de`, `es`, `it`, `nl`, `be`, `at`, `ch`, `ie`, `pt`, `pl`, `se`, `dk`, `no`, `fi`, `cz`, `hu`, `ro`, `gr`, `ca`, `mx`, `br`, `ar`, `cl`, `co`, `au`, `nz`, `in`, `sg`, `ae` and `za`, each in its own currency.
+34: `us`, `gb`, `fr`, `de`, `es`, `it`, `nl`, `be`, `at`, `ch`, `ie`, `pt`, `pl`, `se`, `dk`, `no`, `fi`, `cz`, `hu`, `ro`, `gr`, `tr`, `ca`, `mx`, `br`, `ar`, `cl`, `co`, `au`, `nz`, `in`, `sg`, `ae` and `za`, each in its own currency.
 
 ### Where do I find the product ID?
 
@@ -386,6 +386,7 @@ Use PriceBell from your own language with a typed client:
 | Node.js | [`@pricebell/sdk`](https://www.npmjs.com/package/@pricebell/sdk) | `npm install @pricebell/sdk` |
 | Python | [`pricebell`](https://pypi.org/project/pricebell/) | `pip install pricebell` |
 | Go | [`pricebell-go`](https://pkg.go.dev/github.com/pricebelldev/pricebell-go) | `go get github.com/pricebelldev/pricebell-go` |
+| .NET | [`PriceBell`](https://www.nuget.org/packages/PriceBell) | `dotnet add package PriceBell` |
 | Ruby | [`pricebell`](https://rubygems.org/gems/pricebell) | `gem install pricebell` |
 | PHP | [`pricebell/sdk`](https://packagist.org/packages/pricebell/sdk) | `composer require pricebell/sdk` |
 | Java | [`pricebell-java`](https://github.com/pricebelldev/pricebell-java) | build from source, see its README |
